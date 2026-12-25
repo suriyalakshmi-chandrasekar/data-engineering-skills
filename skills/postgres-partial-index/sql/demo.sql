@@ -4,7 +4,7 @@ CREATE SCHEMA partial_index_demo;
 SET search_path = partial_index_demo;
 
 CREATE TABLE order_line AS
-SELECT g AS id, g % 50000 AS order_id, (g * 7919) % 100000 AS product_id,
+SELECT g AS id, g % 50000 AS order_id, (g::bigint * 7919) % 100000 AS product_id,
        CASE WHEN g % 50 = 0 THEN 'OPEN' ELSE 'CLOSED' END AS status,
        g % 40 = 0 AS is_deleted, repeat('x', 200) AS details
 FROM generate_series(1, 300000) g;
