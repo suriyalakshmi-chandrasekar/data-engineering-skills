@@ -1,0 +1,6 @@
+[
+  {"table": "demo.gold.sales", "recovery_window_days": 30, "deleted_file_retention_days": 7,
+   "log_retention_days": 30, "survive_table_loss": true, "backup_table": "demo_backup.gold.sales"},
+  {"table": "demo.silver.orders", "recovery_window_days": 7, "deleted_file_retention_days": 7,
+   "log_retention_days": 30}
+]

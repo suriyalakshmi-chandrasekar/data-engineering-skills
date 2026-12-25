@@ -1,0 +1,6 @@
+US	10001	Lakeview	North Avalon	NA					0	0	1
+US	10002	Lakeview	North Avalon	NA					0	0	1
+US	10002	Lakeview	South Avalon	SA					0	0	1
+US	00501	St. Orrin	North Avalon	NA					0	0	1
+US	10009	Fort Bell	North Avalon	NA					0	0	1
+CA	X1Y	Montclair-Ést	West Avalon	WA					0	0	1

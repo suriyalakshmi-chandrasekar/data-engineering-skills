@@ -1,0 +1,14 @@
+{
+  "columns": {
+    "customer": ["client", "customer name"],
+    "start_date": ["start", "from"],
+    "end_date": ["end date", "end", "to"],
+    "volume": ["yearly volume", "annual volume"]
+  },
+  "required": ["customer", "start_date", "end_date"],
+  "dates": ["start_date", "end_date"],
+  "date_formats": ["%Y-%m-%d", "%d/%m/%Y"],
+  "date_range": ["start_date", "end_date"],
+  "numbers": ["volume"],
+  "key": ["customer", "start_date"]
+}

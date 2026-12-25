@@ -1,0 +1,7 @@
+key,type,parent,status,assignee,points,logged_hours,due,actual_end
+DEMO-1,Story,,Done,Person A,5,,2026-03-10,2026-03-10
+DEMO-2,Sub-task,DEMO-1,Done,Person A,,3,2026-03-09,2026-03-09
+DEMO-3,Sub-task,DEMO-1,In Progress,Person B,,1,2026-03-12,
+DEMO-4,Story,,In Progress,Person B,8,,2026-03-20,
+DEMO-5,Story,,To Do,Person B,8,,2026-03-20,
+DEMO-6,Sub-task,,Done,Person C,,0,2026-03-13,
